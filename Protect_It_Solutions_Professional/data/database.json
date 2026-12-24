@@ -1,0 +1,197 @@
+{
+    "settings": {
+        "business_name": "Protect It Solutions",
+        "tagline": "Reliable technology. Practical solutions.",
+        "phone": "+91 9028803309",
+        "whatsapp": "919028803309",
+        "email": "enterpratik@gmail.com",
+        "city": "Badlapur, Maharashtra, India",
+        "shop_address": "Shop No 8, Bhagirathi Pride building, Manjarli near Manjarli Post Office, Badlapur (W) 421503",
+        "registered_address": "301, Bakul CHS, Sai Vihar Pawar Complex, Belavli Badlapur West-421503",
+        "owner": "Pratik Durga Shelke",
+        "experience": "15+ years",
+        "site_url": "weprotectyou.in",
+        "hero_title": "Technology care you can count on.",
+        "hero_text": "Expert laptop and computer repair, dependable IT support and smart digital solutions in Badlapur.",
+        "about_text": "Protect It Solutions provides practical repair and digital services for individuals, homes and businesses. Led by Pratik Durga Shelke, the business brings 15+ years of experience in technology support.",
+        "notice": "Free initial diagnosis • Pickup & drop availability can be confirmed when booking"
+    },
+    "services": [
+        {
+            "id": 1,
+            "title": "Laptop & MacBook Repair",
+            "category": "repair",
+            "slug": "laptop-macbook-repair",
+            "icon": "fa-laptop-medical",
+            "description": "Professional diagnosis and repair for laptops and MacBooks, including display, keyboard, battery, charging, overheating and performance issues.",
+            "seo_keyword": "Laptop Repair in Badlapur",
+            "active": true
+        },
+        {
+            "id": 2,
+            "title": "Desktop & PC Repair",
+            "category": "repair",
+            "slug": "desktop-pc-repair",
+            "icon": "fa-computer",
+            "description": "Desktop computer troubleshooting, hardware upgrades, operating system installation, virus removal and performance optimisation.",
+            "seo_keyword": "Computer Repair Badlapur",
+            "active": true
+        },
+        {
+            "id": 3,
+            "title": "Chip-Level Repair",
+            "category": "repair",
+            "slug": "chip-level-repair",
+            "icon": "fa-microchip",
+            "description": "Board-level troubleshooting and component repair for supported laptop and desktop motherboards using professional diagnostic tools.",
+            "seo_keyword": "Chip Level Repair Badlapur",
+            "active": true
+        },
+        {
+            "id": 4,
+            "title": "Printer Repair",
+            "category": "repair",
+            "slug": "printer-repair",
+            "icon": "fa-print",
+            "description": "Printer troubleshooting, servicing and repair for common printing, connectivity, paper-feed and print-quality problems.",
+            "seo_keyword": "Printer Repair Badlapur",
+            "active": true
+        },
+        {
+            "id": 5,
+            "title": "CCTV Installation",
+            "category": "repair",
+            "slug": "cctv-installation",
+            "icon": "fa-video",
+            "description": "CCTV camera installation, configuration and maintenance for homes, shops and offices, with practical security coverage planning.",
+            "seo_keyword": "CCTV Installation Badlapur",
+            "active": true
+        },
+        {
+            "id": 6,
+            "title": "Networking & Data Recovery",
+            "category": "repair",
+            "slug": "networking-data-recovery",
+            "icon": "fa-network-wired",
+            "description": "Network setup and support, connectivity troubleshooting, and data recovery assessment for supported hard drives and SSDs.",
+            "seo_keyword": "Networking and Data Recovery Badlapur",
+            "active": true
+        },
+        {
+            "id": 7,
+            "title": "Website Design",
+            "category": "digital",
+            "slug": "website-design",
+            "icon": "fa-code",
+            "description": "Responsive, professional websites designed to build trust, explain your services and help convert visitors into enquiries.",
+            "seo_keyword": "Website Development Badlapur",
+            "active": true
+        },
+        {
+            "id": 8,
+            "title": "AI-Based Websites",
+            "category": "digital",
+            "slug": "ai-based-websites",
+            "icon": "fa-brain",
+            "description": "Modern websites with suitable AI-assisted features such as chat interfaces, workflow automation and intelligent customer support.",
+            "seo_keyword": "AI Based Website Development",
+            "active": true
+        },
+        {
+            "id": 9,
+            "title": "Domain, Hosting & SSL",
+            "category": "digital",
+            "slug": "domain-hosting-ssl",
+            "icon": "fa-globe",
+            "description": "Domain connection, hosting configuration, SSL setup and deployment support for secure and reliable website operation.",
+            "seo_keyword": "Domain Hosting and SSL",
+            "active": true
+        },
+        {
+            "id": 10,
+            "title": "Website Maintenance",
+            "category": "digital",
+            "slug": "website-maintenance",
+            "icon": "fa-screwdriver-wrench",
+            "description": "Website updates, backups, content changes, issue resolution and routine maintenance to keep your website healthy.",
+            "seo_keyword": "Website Maintenance Badlapur",
+            "active": true
+        },
+        {
+            "id": 11,
+            "title": "Digital Marketing & SEO",
+            "category": "digital",
+            "slug": "digital-marketing-seo",
+            "icon": "fa-chart-line",
+            "description": "Search optimisation, local SEO, social media support and digital campaigns planned around your business goals.",
+            "seo_keyword": "Digital Marketing Badlapur",
+            "active": true
+        }
+    ],
+    "faqs": [
+        {
+            "id": 1,
+            "question": "Do you provide laptop pickup and drop in Badlapur?",
+            "answer": "Pickup and drop availability can be confirmed when you contact us with your location and device details.",
+            "active": true
+        },
+        {
+            "id": 2,
+            "question": "Do you check a device before repair?",
+            "answer": "We perform an initial diagnosis and explain the identified issue and proposed solution before proceeding with repair.",
+            "active": true
+        },
+        {
+            "id": 3,
+            "question": "Which laptop brands do you support?",
+            "answer": "We support a range of brands including HP, Dell, Lenovo, Apple, Acer, ASUS, MSI, Samsung and Toshiba, depending on the model and issue.",
+            "active": true
+        },
+        {
+            "id": 4,
+            "question": "Do you build business websites?",
+            "answer": "Yes. We provide website design, AI-based website features, domain and hosting setup, maintenance and SEO services.",
+            "active": true
+        }
+    ],
+    "reviews": [],
+    "gallery": [
+        {
+            "id": 1,
+            "image": "repair.webp",
+            "caption": "Professional laptop repair"
+        },
+        {
+            "id": 2,
+            "image": "diagnosis.jpg",
+            "caption": "Device diagnosis"
+        },
+        {
+            "id": 3,
+            "image": "inform.webp",
+            "caption": "Clear customer communication"
+        },
+        {
+            "id": 4,
+            "image": "delivery.jpg",
+            "caption": "Device delivery"
+        }
+    ],
+    "enquiries": [
+        {
+            "id": "1798133968-f8f02b",
+            "name": "TEJASWINI ANDHALE",
+            "phone": "7219671826",
+            "service": "Laptop & MacBook Repair",
+            "issue": "Display Problem",
+            "created_at": "2026-12-24T18:39:28+01:00",
+            "status": "New"
+        }
+    ],
+    "users": [
+        {
+            "username": "Protectadmin",
+            "password": "$2y$10$duWhnwSf4g1hZXzjuTRBxOLDPn8G8M8meDC6HpJQbw9rRpLNCP27S"
+        }
+    ]
+}
